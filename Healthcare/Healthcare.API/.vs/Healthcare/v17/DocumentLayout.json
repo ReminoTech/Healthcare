@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.application\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|solutionrelative:healthcare.application\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|solutionrelative:healthcare.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.infrastructure\\repositories\\efrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|solutionrelative:healthcare.infrastructure\\repositories\\efrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.infrastructure\\migrations\\20251008151518_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|solutionrelative:healthcare.infrastructure\\migrations\\20251008151518_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|solutionrelative:healthcare.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FCFA5E-ECF0-4E2C-BE6C-4BC82E5934E2}|Healthcare.Domain\\Healthcare.Domain.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.domain\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17FCFA5E-ECF0-4E2C-BE6C-4BC82E5934E2}|Healthcare.Domain\\Healthcare.Domain.csproj|solutionrelative:healthcare.domain\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17FCFA5E-ECF0-4E2C-BE6C-4BC82E5934E2}|Healthcare.Domain\\Healthcare.Domain.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17FCFA5E-ECF0-4E2C-BE6C-4BC82E5934E2}|Healthcare.Domain\\Healthcare.Domain.csproj|solutionrelative:healthcare.domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.tests\\healthcare.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|solutionrelative:healthcare.tests\\healthcare.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|solutionrelative:healthcare.application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.infrastructure\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09764A4D-99B8-4E27-9655-0ABB37DFE1AE}|Healthcare.Infrastructure\\Healthcare.Infrastructure.csproj|solutionrelative:healthcare.infrastructure\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\contracts\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\contracts\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.tests\\appointmentauthintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|solutionrelative:healthcare.tests\\appointmentauthintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035938625665.testlog||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035677580655.testlog||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.tests\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|solutionrelative:healthcare.tests\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.application\\validation\\appointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|solutionrelative:healthcare.application\\validation\\appointmentdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|build{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|build{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}|solutionrelative:ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.tests\\appointmentservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28781-061B-4479-9430-BE61D0BC15FD}|Healthcare.Tests\\Healthcare.Tests.csproj|solutionrelative:healthcare.tests\\appointmentservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare.application\\services\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96639025-CA9F-46F9-B87F-8153F6A90E17}|Healthcare.Application\\Healthcare.Application.csproj|solutionrelative:healthcare.application\\services\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\healthcare.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\healthcare.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|c:\\users\\kutl\\healthcare\\healthcare.api\\healthcare\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA31D43-D660-46E9-8626-FFE068323118}|Healthcare\\Healthcare.API.csproj|solutionrelative:healthcare\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Domain\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "Healthcare.Domain\\Entities\\Appointment.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Domain\\Entities\\Appointment.cs",
+              "RelativeToolTip": "Healthcare.Domain\\Entities\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:14:19.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Domain\\Entities\\Doctor.cs",
+              "RelativeDocumentMoniker": "Healthcare.Domain\\Entities\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Domain\\Entities\\Doctor.cs",
+              "RelativeToolTip": "Healthcare.Domain\\Entities\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:19:40.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Healthcare.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Healthcare.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:25:36.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251008151518_Init.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Migrations\\20251008151518_Init.cs",
+              "RelativeDocumentMoniker": "Healthcare.Infrastructure\\Migrations\\20251008151518_Init.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Migrations\\20251008151518_Init.cs",
+              "RelativeToolTip": "Healthcare.Infrastructure\\Migrations\\20251008151518_Init.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:15:18.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EfRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Repositories\\EfRepository.cs",
+              "RelativeDocumentMoniker": "Healthcare.Infrastructure\\Repositories\\EfRepository.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Repositories\\EfRepository.cs",
+              "RelativeToolTip": "Healthcare.Infrastructure\\Repositories\\EfRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:13:05.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Healthcare.Infrastructure\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Healthcare.Infrastructure\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:13:07.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\DTOs\\AppointmentDto.cs",
+              "RelativeDocumentMoniker": "Healthcare.Application\\DTOs\\AppointmentDto.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\DTOs\\AppointmentDto.cs",
+              "RelativeToolTip": "Healthcare.Application\\DTOs\\AppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:16:00.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Healthcare.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\Healthcare.Tests.csproj",
+              "RelativeDocumentMoniker": "Healthcare.Tests\\Healthcare.Tests.csproj",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\Healthcare.Tests.csproj",
+              "RelativeToolTip": "Healthcare.Tests\\Healthcare.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T08:13:16.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Program.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Program.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Program.cs",
+              "RelativeToolTip": "Healthcare\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAKcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:51:58.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Healthcare.Application\\Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "Healthcare.Application\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:19:47.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Seed\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Healthcare.Infrastructure\\Seed\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Infrastructure\\Seed\\DbSeeder.cs",
+              "RelativeToolTip": "Healthcare.Infrastructure\\Seed\\DbSeeder.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:18:08.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\appsettings.json",
+              "RelativeDocumentMoniker": "Healthcare\\appsettings.json",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\appsettings.json",
+              "RelativeToolTip": "Healthcare\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T08:51:40.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Options\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Options\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Options\\JwtOptions.cs",
+              "RelativeToolTip": "Healthcare\\Options\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:23:30.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Contracts\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Contracts\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Contracts\\LoginDto.cs",
+              "RelativeToolTip": "Healthcare\\Contracts\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:21:04.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "Healthcare\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:33:36.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\CustomWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "Healthcare.Tests\\CustomWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\CustomWebApplicationFactory.cs",
+              "RelativeToolTip": "Healthcare.Tests\\CustomWebApplicationFactory.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvykAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:50:24.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAP0AAAAAAAAAAAApwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-16T18:12:28.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppointmentAuthIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\AppointmentAuthIntegrationTests.cs",
+              "RelativeDocumentMoniker": "Healthcare.Tests\\AppointmentAuthIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\AppointmentAuthIntegrationTests.cs",
+              "RelativeToolTip": "Healthcare.Tests\\AppointmentAuthIntegrationTests.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAUwDkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T07:54:08.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Post_WithViewerRole_Returns403-638956035677580655.testlog",
+              "DocumentMoniker": "C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035677580655.testlog",
+              "RelativeDocumentMoniker": "..\\..\\..\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035677580655.testlog",
+              "ToolTip": "C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035677580655.testlog [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035677580655.testlog [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T08:46:07.825Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Post_WithViewerRole_Returns403-638956035938625665.testlog",
+              "DocumentMoniker": "C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035938625665.testlog",
+              "RelativeDocumentMoniker": "..\\..\\..\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035938625665.testlog",
+              "ToolTip": "C:\\Users\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035938625665.testlog [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\Developer\\AppData\\Local\\Temp\\VsTempFiles\\Post_WithViewerRole_Returns403-638956035938625665.testlog [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-09T08:46:33.919Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppointmentDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Validation\\AppointmentDtoValidator.cs",
+              "RelativeDocumentMoniker": "Healthcare.Application\\Validation\\AppointmentDtoValidator.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Validation\\AppointmentDtoValidator.cs",
+              "RelativeToolTip": "Healthcare.Application\\Validation\\AppointmentDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:21:24.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Healthcare\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\appsettings.Development.json",
+              "RelativeToolTip": "Healthcare\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T08:24:34.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Services\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "Healthcare.Application\\Services\\IAppointmentService.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Application\\Services\\IAppointmentService.cs",
+              "RelativeToolTip": "Healthcare.Application\\Services\\IAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:18:07.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppointmentServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\AppointmentServiceTest.cs",
+              "RelativeDocumentMoniker": "Healthcare.Tests\\AppointmentServiceTest.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare.Tests\\AppointmentServiceTest.cs",
+              "RelativeToolTip": "Healthcare.Tests\\AppointmentServiceTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:07:58.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ci.yml",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\ci.yml",
+              "RelativeDocumentMoniker": "ci.yml",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\ci.yml",
+              "RelativeToolTip": "ci.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-10-09T06:44:42.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "Healthcare\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:21:09.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Healthcare\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\WeatherForecast.cs",
+              "RelativeToolTip": "Healthcare\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:56:59.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Healthcare.http",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Healthcare.http",
+              "RelativeDocumentMoniker": "Healthcare\\Healthcare.http",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Healthcare.http",
+              "RelativeToolTip": "Healthcare\\Healthcare.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-07T08:51:48.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Healthcare\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Kutl\\Healthcare\\Healthcare.API\\Healthcare\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Healthcare\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:50:05.549Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

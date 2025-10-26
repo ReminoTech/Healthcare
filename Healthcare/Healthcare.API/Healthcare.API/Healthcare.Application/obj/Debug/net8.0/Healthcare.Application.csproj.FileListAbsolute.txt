@@ -1,0 +1,17 @@
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.deps.json
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Application.pdb
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Domain.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Infrastructure.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Domain.pdb
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\bin\Debug\net8.0\Healthcare.Infrastructure.pdb
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.csproj.AssemblyReference.cache
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.AssemblyInfoInputs.cache
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.AssemblyInfo.cs
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.csproj.CoreCompileInputs.cache
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthca.EA43349D.Up2Date
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\refint\Healthcare.Application.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\Healthcare.Application.pdb
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare.Application\obj\Debug\net8.0\ref\Healthcare.Application.dll

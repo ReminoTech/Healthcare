@@ -1,0 +1,11 @@
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Healthcare.exe
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\appsettings.json
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Healthcare.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Healthcare.deps.json
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Healthcare.runtimeconfig.json
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Healthcare.pdb
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Developer\source\repos\Healthcare.API\Healthcare\obj\Debug\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
